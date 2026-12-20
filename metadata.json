@@ -1,0 +1,6 @@
+{
+  "name": "MECHANICA — Advanced Classical Mechanics 3D Laboratory",
+  "description": "Interactive 3D scientific visualization laboratory for classical mechanics with real-time RK4 and Velocity Verlet numerical integration, KaTeX derivations, and six simulation chambers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
